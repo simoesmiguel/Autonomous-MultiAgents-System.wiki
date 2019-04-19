@@ -20,7 +20,7 @@ Agents will opt for mixed-strategies otherwise (probabilities should assume two 
 
 
 We can constrain the agent to uniquely search for Nash equilibria or for a mixed-strategy by replacing
-decide-conditional by either decide-nash [15%] or decide-mixed [15%], respectively.
+decide-conditional by either decide-nash or decide-mixed, respectively.
 There is no need to implement decide-mixed behavior for more than two tasks.
 If there is no Nash or if task allocation (under a mixed-strategy) cannot be found the agent should return
 blank-decision
