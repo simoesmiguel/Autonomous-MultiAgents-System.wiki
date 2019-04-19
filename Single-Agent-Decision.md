@@ -9,10 +9,10 @@ in this latter case the proportional amount of utility. An agent can access the 
 pursuing a single task, and the rounded, total utility when considering a mix of tasks.
 **Example: **
 
-agent> T2
-(3,T2.A.A3)
-agent> (31%,T1;69%,T2)
-(2,NA)
+* agent> T2
+* (3,T2.A.A3)
+* agent> (31%,T1;69%,T2)
+* (2,NA)
 
 Encounters between two agents can occur. In this context, the perceived utility of executing a given task is
 conditional to the task being executed by the other agent. Agents may have a different set of elicitable tasks.
@@ -30,13 +30,13 @@ current utility (the utility after the decision) and can use the decision’s ou
 
 **Example:**
 
-console> decide-rational (T1=[A=(1,1)],T2=[A=(60%,-1),B=(40%,1)]) 4
-agent> T1
-console> (-3,T1.B)
-agent> T2
-console> (-2,T2.C)
-agent> T1
-console> (1,T1.A)
+* console> decide-rational (T1=[A=(1,1)],T2=[A=(60%,-1),B=(40%,1)]) 4
+* agent> T1
+* console> (-3,T1.B)
+* agent> T2
+* console> (-2,T2.C)
+* agent> T1
+* console> (1,T1.A)
 
 At the end, the internal lottery for task 2 is T2=[C=(1,-2)] since a single observation was recorded.
 
