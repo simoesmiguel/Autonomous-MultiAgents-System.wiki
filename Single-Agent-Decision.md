@@ -2,7 +2,9 @@ Consider a world where agents are faced with task decisions in either single-age
 Each task is seen as a lottery where the probability associated with a specific (sub)option is either given by a
 belief or implicitly defined based on the number of times an agent observed a given option.
 
-**Example**: (T1=[A=(60%,3),B=(40%,-1)],T2=[A=(30%,[A1=(18,4),A2=(2,2)]),B=(40%,[B1=(80%,2),B2=(20%,3)]),C=(30%,1)])
+**Example:**
+
+(T1=[A=(60%,3),B=(40%,-1)],T2=[A=(30%,[A1=(18,4),A2=(2,2)]),B=(40%,[B1=(80%,2),B2=(20%,3)]),C=(30%,1)])
 
 An agent can either select a single task or allocate a percentage of effort across the possible tasks, receiving
 in this latter case the proportional amount of utility. An agent can access the outcome of a decision when
